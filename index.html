@@ -69,6 +69,10 @@ nav{position:sticky;top:0;z-index:10;background:var(--surface-page);
   padding:13px 26px;border-radius:999px;white-space:nowrap}
 .btn:hover{background:var(--accent-strong);text-decoration:none}
 .btn.small{font-size:14px;padding:9px 18px}
+/* Apple's badge, unchanged. Clear space around it is a quarter of its height. */
+.store-badge{display:inline-block;line-height:0;margin:14px 14px 14px 0}
+.store-badge:hover{text-decoration:none}
+.store-badge img{display:block;height:56px;width:auto}
 @media (max-width:760px){.nav-links{display:none}}
 
 /* Hero */
@@ -178,7 +182,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px}
       <a href="#support">Support</a>
       <a href="#about">About</a>
     </div>
-    <span class="btn small" style="margin-left:auto">Coming to iPhone</span>
+    <a class="btn small" style="margin-left:auto" href="https://apps.apple.com/us/app/id6828188968">Get the app</a>
   </div>
 </nav>
 
@@ -187,7 +191,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px}
     <div>
       <h1>Stocked up,<br>settled down.</h1>
       <p class="sub">Shelfinch tracks your household supplies, and that's it.</p>
-      <span class="btn">Coming to iPhone</span>
+      <a class="store-badge" href="https://apps.apple.com/us/app/id6828188968"><img src="assets/app-store-badge.svg"
+        alt="Download on the App Store" width="120" height="40"></a>
     </div>
     <div class="phone-stage">
       <div class="device"><img src="assets/app-home.jpg"
@@ -330,7 +335,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px}
 <section class="cta">
   <h2>Settle the shelves.</h2>
   <p>Free for your first 50 items — no account, ever.</p>
-  <span class="btn">Coming to iPhone</span>
+  <a class="btn" href="https://apps.apple.com/us/app/id6828188968">Get the app</a>
 </section>
 
 <section class="about" id="about">
